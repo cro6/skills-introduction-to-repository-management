@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @cro6
+/src/backend/database.py      @cro6
+/src/backend/routers/auth.py  @cro6
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @cro6
